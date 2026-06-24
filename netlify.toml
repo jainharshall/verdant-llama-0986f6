@@ -1,0 +1,6 @@
+[functions]
+  included_files = ["db_backup.json"]
+
+[build]
+  command = "yarn run build"
+  publish = ".next"
